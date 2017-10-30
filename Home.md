@@ -9,7 +9,10 @@ Nazwa komponentu: home
 Dane:
 * title - tytuł strony
 * subtitle - podtytuł, umieszczony nad tytułem strony
-* 
+* description - krótki opis strony
+* primaryButton - główny przycisk Call to Action
+    * text - tekst przycisku
+    * link - link przycisku
 
 ## Przykładowy plik konfiguracyjny
 
