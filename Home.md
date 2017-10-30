@@ -6,6 +6,7 @@ Kod źródłowy:
 
 ## Tworzenie komponentu
 Nazwa komponentu: home
+
 Dane:
 * title - tytuł strony
 * subtitle - podtytuł, umieszczony nad tytułem strony
