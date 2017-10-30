@@ -6,9 +6,10 @@ Kod źródłowy:
 ## Tworzenie komponentu
 
 ## Przykładowy plik konfiguracyjny
-_{
-    	"name": "home",
-      "data": {
+_
+{
+    "name": "home",
+    "data": {
         "title": "Webstarter 2017",
         "subtitle": "Akai",
         "description": "Zbiór prelekcji wprowadzających w świat webdevelopmentu przygotowanych przez firmy IT we współpracy z Akademickim Kołem Aplikacji Internetowych.",
@@ -25,4 +26,5 @@ _{
           "link": "#"
         }
       }
-    },_
+    }
+_
