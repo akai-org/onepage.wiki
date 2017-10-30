@@ -6,8 +6,8 @@ Kod źródłowy:
 ## Tworzenie komponentu
 
 ## Przykładowy plik konfiguracyjny
-_
-{
+
+    {
     "name": "home",
     "data": {
         "title": "Webstarter 2017",
@@ -27,4 +27,3 @@ _
         }
       }
     }
-_
