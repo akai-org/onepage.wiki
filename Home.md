@@ -3,27 +3,33 @@ Dokumentacja komponentu
 
 Kod źródłowy: 
 
+
 ## Tworzenie komponentu
+Nazwa komponentu: home
+Dane:
+* title - tytuł strony
+* subtitle - podtytuł, umieszczony nad tytułem strony
+* 
 
 ## Przykładowy plik konfiguracyjny
 
     {
-    "name": "home",
-    "data": {
-        "title": "Webstarter 2017",
-        "subtitle": "Akai",
-        "description": "Zbiór prelekcji wprowadzających w świat webdevelopmentu przygotowanych przez firmy IT we współpracy z Akademickim Kołem Aplikacji Internetowych.",
-        "primaryButton": {
-          "text": "Zarezerwuj miejsce",
-          "link": "#"
-        },
-        "seconadryButton": {
-          "text": "Kontakt",
-          "link": "#"
-        },
-        "scrollButton": {
-          "text": "Dowiedz się więcej",
-          "link": "#"
+        "name": "home",
+        "data": {
+            "title": "Webstarter 2017",
+            "subtitle": "Akai",
+            "description": "Zbiór prelekcji wprowadzających w świat webdevelopmentu przygotowanych przez firmy IT we współpracy z Akademickim Kołem Aplikacji Internetowych.",
+            "primaryButton": {
+                "text": "Zarezerwuj miejsce",
+                "link": "#"
+            },
+            "seconadryButton": {
+                "text": "Kontakt",
+                "link": "#"
+            },
+            "scrollButton": {
+                "text": "Dowiedz się więcej",
+                "link": "#"
+            }
         }
-      }
     }
