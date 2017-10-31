@@ -44,4 +44,4 @@ Dane:
 
 ## Wygląd wygenerowanego komponentu
 
-image::https://user-images.githubusercontent.com/17861616/32252256-e467e442-be94-11e7-9be6-41efe4f9f9b4.png[Home]
+![Home](https://user-images.githubusercontent.com/17861616/32252256-e467e442-be94-11e7-9be6-41efe4f9f9b4.png)
