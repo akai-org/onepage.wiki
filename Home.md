@@ -1,7 +1,8 @@
 Kod źródłowy: https://github.com/akai-org/onepage/blob/master/src/js/components/home.js
 
 ## Tworzenie komponentu
-Nazwa komponentu: home
+Nazwa komponentu: `home`
+Selektor: `#home`
 
 Dane:
 * title - tytuł strony
