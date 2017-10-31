@@ -1,5 +1,3 @@
-**Dokumentacja komponentu**
-
 Kod źródłowy: https://github.com/akai-org/onepage/blob/master/src/js/components/home.js
 
 ## Tworzenie komponentu
