@@ -6,18 +6,18 @@ Nazwa komponentu: `home`
 Selektor: `#home`
 
 Dane:
-* title - tytuł strony
-* subtitle - podtytuł, umieszczony nad tytułem strony
-* description - krótki opis strony
-* primaryButton - główny przycisk Call to Action
-    * text - tekst przycisku
-    * link - link przycisku
-* secondaryButton - pomocniczy przycisk Call to Action
-    * text - tekst przycisku
-    * link - link przycisku
-* scrollButton - przycisk do przescrollowania do następnej sekcji
-    * text - tekst przycisku
-    * link - link przycisku (najlepiej selektor sekcji następnej)
+* `title` - tytuł strony
+* `subtitle` - podtytuł, umieszczony nad tytułem strony
+* `description` - krótki opis strony
+* `primaryButton` - główny przycisk Call to Action
+    * `text` - tekst przycisku
+    * `link` - link przycisku
+* `secondaryButton` - pomocniczy przycisk Call to Action
+    * `text` - tekst przycisku
+    * `link` - link przycisku
+* `scrollButton` - przycisk do przescrollowania do następnej sekcji
+    * `text` - tekst przycisku
+    * `link` - link przycisku (najlepiej selektor sekcji następnej)
 
 ## Przykładowy plik konfiguracyjny
 
