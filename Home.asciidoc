@@ -6,6 +6,7 @@ Kod źródłowy: https://github.com/akai-org/onepage/blob/master/src/js/componen
 Nazwa komponentu: home
 
 Dane:
+
 * title - tytuł strony
 * subtitle - podtytuł, umieszczony nad tytułem strony
 * description - krótki opis strony
