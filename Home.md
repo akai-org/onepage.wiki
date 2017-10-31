@@ -2,6 +2,7 @@ Kod źródłowy: https://github.com/akai-org/onepage/blob/master/src/js/componen
 
 ## Tworzenie komponentu
 Nazwa komponentu: `home`
+
 Selektor: `#home`
 
 Dane:
