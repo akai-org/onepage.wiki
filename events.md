@@ -6,9 +6,7 @@ Nazwa komponentu: `events`
 Selektor: `#events`
 
 Dane:
-* `events` - tablica obiektów, które opisują pojedynczą prelekcję.
-
-Struktura pojedynczej prelekcji: 
+* `events` - tablica obiektów, które opisują pojedynczą prelekcję. Każdy obiekt zawiera poniższe atrybuty:
     * `title` - tytuł prelekcji
     * `time` - godzina prelekcji
     * `author` - imię, nazwisko i nazwa firmy prelegenta
@@ -21,10 +19,10 @@ Struktura pojedynczej prelekcji:
 
 ## Przykładowy plik konfiguracyjny
 
- {
-    	"name": "events",
+    {
+      "name": "events",
       "data": {
-        "events": [
+      "events": [
           {
             "title": "Web Development, based on Paymentwall experience and business perspective",
             "time": "17:30",
@@ -88,6 +86,7 @@ Struktura pojedynczej prelekcji:
         ]
       }
     }
+
 
 ## Wygląd wygenerowanego komponentu
 
