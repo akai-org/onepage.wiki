@@ -31,7 +31,7 @@ Dane:
                 "text": "Zarezerwuj miejsce",
                 "link": "#"
             },
-            "seconadryButton": {
+            "secondaryButton": {
                 "text": "Kontakt",
                 "link": "#"
             },
