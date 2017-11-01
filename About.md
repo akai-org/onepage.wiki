@@ -1,4 +1,4 @@
-Kod źródłowy: https://github.com/akai-org/onepage/blob/master/src/js/components/home.js
+Kod źródłowy: https://github.com/akai-org/onepage/blob/master/src/js/components/about.js
 
 ## Tworzenie komponentu
 Nazwa komponentu: `about`
@@ -17,7 +17,7 @@ Dane:
 ```
 {
     	"name": "about",
-      "data": {
+        "data": {
       	"title": "Z roku na rok rozwój technologiczny nabiera rozpędu",
         "subtitle": "O wydarzeniu",
         "text": [
