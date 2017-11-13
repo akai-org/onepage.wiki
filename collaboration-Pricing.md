@@ -11,7 +11,7 @@ Dane:
 * `collaboration` - obiekt opisujący wszystkie warunki współpracy (atrybuty opisane poniżej)
     * `benefits` - obiekt opisujący profity dla firm
         * `name` - nazwa listy benefitów
-        * `categories` - lista benefitów (stringi)
+        * `categories` - lista wszystkich benefitów dla firm (stringi)
         * `plans` - lista pakietów współpracy (w zależności od ceny)
             * `name` - nazwa pakietu
             * `price` - cena pakietu
