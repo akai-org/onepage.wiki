@@ -17,6 +17,12 @@ Dane:
             * `price` - cena pakietu
             * `period` - jednostka czasu, której dotyczy cena (np. semestr)
             * `benefits` - lista benefitów danego pakietu (lista o tej samej długości, co 'categories'!!!). Zawiera w zależności od odpowiadającemu jej wartości w liście `categories` wartość boolean, lub wartość typu string.
+    * `additional` - obiekt z informacjami dodatkowymi pod tabelką (drobna czcionka)
+        * `title` - tytuł informacji dodatkowej (pogrubiony tekst)
+        * `text` - treść informacji dodatkowej
+    * `cta` - call to action - przycisk zachęcający do współpracy
+        * `text` - tekst wewnątrz przycisku
+        * `link` - url, do którego przenosi przycisk cta
 
 ## Przykładowy plik konfiguracyjny
 
