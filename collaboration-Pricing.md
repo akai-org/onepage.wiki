@@ -5,18 +5,18 @@ Nazwa komponentu: `collaborationPricing`
 
 Selektor: `#collaboration`
 
-TODO:
 Dane:
-* `events` - tablica obiektów, które opisują pojedynczą prelekcję. Każdy obiekt zawiera poniższe atrybuty:
-    * `title` - tytuł prelekcji
-    * `time` - godzina prelekcji
-    * `author` - imię, nazwisko i nazwa firmy prelegenta
-    * `aboutAuthor` - krótkie przedstawienie prelegenta
-    * `information` - tablica stringów (każdy string to zagadnienie poruszone na prelekcji)
-    * `image` - zdjęcie prowadzącego
-        * `src` - ścieżka do obrazka
-        * `alt` - tekst alternatywny
-
+* `title` - tytuł sekcji wyświetlony na na samej górze
+* `text` - krótka zajawka wyświetlana pod tytułem
+* `collaboration` - obiekt opisujący wszystkie warunki współpracy (atrybuty opisane poniżej)
+    * `benefits` - obiekt opisujący profity dla firm
+        * `name` - nazwa listy benefitów
+        * `categories` - lista benefitów (stringi)
+        * `plans` - lista pakietów współpracy (w zależności od ceny)
+            * `name` - nazwa pakietu
+            * `price` - cena pakietu
+            * `period` - jednostka czasu, której dotyczy cena (np. semestr)
+            * `benefits` - lista benefitów danego pakietu (lista o tej samej długości, co 'categories'!!!). Zawiera w zależności od odpowiadającemu jej wartości w liście `categories` wartość boolean, lub wartość typu string.
 
 ## Przykładowy plik konfiguracyjny
 
